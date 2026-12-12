@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ankit Kumar
 
-<!--
-**ankitkumar7419/ankitkumar7419** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science student · C++ & DSA · Python automation**
 
-Here are some ideas to get you started:
+I’m learning software engineering by building projects I can use and explain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [Laptop Controller](https://github.com/ankitkumar7419/Laptop_Controller)
+
+A Python project exploring hands-free interaction with a Windows laptop.
+
+## What I’m learning
+
+- **C++ & DSA:** Data structures, algorithms, and problem solving
+- **Python:** Windows automation and debugging
+- **DBMS:** How applications store and retrieve data
